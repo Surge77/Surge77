@@ -52,30 +52,12 @@ Here are some ideas to get you started:
 
 ## :hammer_and_wrench: **Languages and Technologies**
 
-### **Programming Languages**  
-[![My Skills](https://skillicons.dev/icons?i=java,c,cpp,py,ts,go,rust,js,solidity,html,css&perline=12)](https://skillicons.dev)  
-
-### **Scripting & Shell**  
-[![My Skills](https://skillicons.dev/icons?i=bash,powershell&perline=12)](https://skillicons.dev)  
-
-### **Frameworks & Libraries**  
-[![My Skills](https://skillicons.dev/icons?i=nextjs,react,nodejs,nestjs,redux,threejs,tailwind,bootstrap,spring,express,flask,django,fastapi,tauri,prisma,qt,maven,gradle&perline=12)](https://skillicons.dev)  
-
-### **Testing & Developer Tools**  
-[![My Skills](https://skillicons.dev/icons?i=jest,vitest,vite,cmake,postman,vscode,vim,npm,pnpm,yarn&perline=12)](https://skillicons.dev)  
-
-### **Version Control & Collaboration**  
-[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,discord,linkedin,notion,obsidian,md,twitter&perline=12)](https://skillicons.dev)  
-
-### **Cloud Platforms & DevOps**  
-[![My Skills](https://skillicons.dev/icons?i=aws,azure,gcp,vercel,netlify,docker,kubernetes,githubactions,grafana,prometheus,nginx,cloudflare,workers,ubuntu,windows,supabase,appwrite&perline=12)](https://skillicons.dev)  
-
-
-### **Databases & Data Tools**  
-[![My Skills](https://skillicons.dev/icons?i=mysql,mongodb,redis,postgres,sqlite,kafka,sklearn,pytorch,tensorflow&perline=8)](https://skillicons.dev)
-
-
-
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/stack-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="profile/cards/stack-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <img src="profile/cards/stack-light.svg" width="100%" alt="C++, Java, Go, Python, Rust, TypeScript, React, Next.js, Spring Boot, FastAPI, Node.js, Kafka, PostgreSQL, Redis, Docker, GitHub Actions">
+</picture>
 
 ## 📈 My GitHub Activity
 

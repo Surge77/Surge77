@@ -1,0 +1,12 @@
+{
+  "name": "surge77-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node profile/render.mjs",
+    "test": "node --test profile/test/*.test.mjs"
+  },
+  "devDependencies": {
+    "simple-icons": "16.41.0"
+  }
+}

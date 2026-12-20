@@ -1,0 +1,20 @@
+{
+  "stack": [
+    { "name": "C++", "icon": "siCplusplus" },
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "Go", "icon": "siGo" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "Rust", "icon": "siRust" },
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "Spring Boot", "icon": "siSpringboot" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Node.js", "icon": "siNodedotjs" },
+    { "name": "Kafka", "icon": "siApachekafka" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Redis", "icon": "siRedis" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "GitHub Actions", "icon": "siGithubactions" }
+  ]
+}
