@@ -88,6 +88,14 @@ Here are some ideas to get you started:
 </picture>
 <!-- /card:stats -->
 
+![GitHub Timeline](https://www.githubtimeline.com/api/embed/svg/ght_zYrqCy8RsGmtrVlqzAUQdFkdNLHhPfqN?view=active&theme=cherry-blossom&width=1200)
+
+<!-- Optional parameters:
+  - view: range | first | active (default: range)
+  - theme: light | dark | skyline | hacker | edgerunner | wicked | cherry-blossom | deep-waters | forest | neon-purple | grayscale | retro (default: light)
+  - width: 400-1200 (default: 800)
+-->
+
 ## 🕹️ Connect with me
 
 [Email](mailto:work.tejasx@gmail.com)&nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/tjx7777)&nbsp;&nbsp;&nbsp; [X](https://x.com/TEJAS17__)&nbsp;&nbsp;&nbsp; [Telegram](https://t.me/QzQa77)&nbsp;&nbsp;&nbsp; [Reddit](https://www.reddit.com/user/Fluid_Catch1243/)
