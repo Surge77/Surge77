@@ -1,0 +1,12 @@
+{
+  "username": "Surge77",
+  "since": 2023,
+  "log": [
+    { "hash": "986579f", "head": true, "repo": "aura", "message": "interruptible voice loop", "date": "Dec 2026" },
+    { "hash": "e8a39ab", "tag": "v1.0.0-rc.1", "repo": "strata", "message": "storage engine release candidate", "date": "Nov 2026" },
+    { "hash": "7c5c2ce", "repo": "evalgate", "message": "judge calibrated, 83 of 90 labels agree", "date": "Jul 2026" },
+    { "hash": "9a88114", "repo": "relay", "message": "two-node fleet behind a load balancer", "date": "Jun 2026" },
+    { "hash": "fe2d952", "repo": "limitbook-java", "message": "2.44M orders/sec on one thread", "date": "Jun 2026" },
+    { "hash": "e113a4a", "repo": "dsa-lab", "message": "data structures from scratch", "date": "Jul 2025" }
+  ]
+}

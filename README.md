@@ -26,6 +26,17 @@ Here are some ideas to get you started:
 
 📍**India  |  🚀  I build developer tools and systems software — CLIs, desktop apps, and AI-agent infrastructure.** 
 
+## About me
+
+<!-- card:about -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/about-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="profile/cards/about-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <img src="profile/cards/about-light.svg" width="100%" alt="Dec 2026: aura, interruptible voice loop. Nov 2026: strata, storage engine release candidate. Jul 2026: evalgate, judge calibrated, 83 of 90 labels agree. Jun 2026: relay, two-node fleet behind a load balancer. Jun 2026: limitbook-java, 2.44M orders/sec on one thread. Jul 2025: dsa-lab, data structures from scratch">
+</picture>
+<!-- /card:about -->
+
 ## Current projects
 
 - [uptick](https://github.com/Surge77/uptick) - Distributed uptime monitoring, incident tracking and public status pages — multi-region quorum probing, dependency-aware alert suppression, SLA computed from real incident durations (TypeScript)
@@ -79,6 +90,30 @@ Here are some ideas to get you started:
 
 ## 📈 My GitHub Activity
 
+### Stats
+
+<!-- card:stats -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="profile/cards/stats-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,664, Pull requests: 325, Issues: 20, Stars: 8, Repositories: 90">
+</picture>
+<!-- /card:stats -->
+
+### Streak
+
+<!-- card:streak -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/streak-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="profile/cards/streak-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img src="profile/cards/streak-light.svg" width="100%" alt="3,208 contributions in the last year. Current streak: 1 day. Longest streak: 14 days, 16 to 29 October.">
+</picture>
+<!-- /card:streak -->
+
+### Timeline
+
 ![GitHub Timeline](https://www.githubtimeline.com/api/embed/svg/ght_zYrqCy8RsGmtrVlqzAUQdFkdNLHhPfqN?view=active&theme=cherry-blossom&width=1200)
 
 <!-- Optional parameters:
@@ -87,27 +122,6 @@ Here are some ideas to get you started:
   - width: 400-1200 (default: 800)
 -->
 
-![Contribution activity](https://ghchart.rshah.org/e05c8a/Surge77)
-
-
-
-
 ## 🕹️ Connect with me
 
-📫 **Email —** [work.tejasx@gmail.com](mailto:work.tejasx@gmail.com)
-
-<a href="https://x.com/TEJAS17__" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/ba2f1dd61a467765512819794257a3ff/raw/8c9143f52df9d1ee048f06c8d02381a225774937/twitter.svg" alt="X" width="40" />
-</a>
-
-<a href="https://www.linkedin.com/in/tjx7777" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/f1d1966766941584eb3b4b04c9d589e6/raw/8a42e4d3cf5850b0254eb52b7fc2e966f94e1ff5/Linkedin.svg" alt="LinkedIn" width="40" />
-</a>
-
-<a href="https://t.me/QzQa77" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/10a16ba5de08aa2a313bcc518bbfe401/raw/bd734fdd2795752a332ef15211a3301d8c058139/Telegram.svg" alt="Telegram" width="40" />
-</a>
-
-<a href="https://www.reddit.com/user/Fluid_Catch1243/" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/05ac1825b61cd5c6bfd035824a135644/raw/d6ed772037261ab73a3b8dffd3318d6c37c1d91c/reddit.svg" alt="Reddit" width="40" />
-</a>
+[Email](mailto:work.tejasx@gmail.com)&nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/tjx7777)&nbsp;&nbsp;&nbsp; [X](https://x.com/TEJAS17__)&nbsp;&nbsp;&nbsp; [Telegram](https://t.me/QzQa77)&nbsp;&nbsp;&nbsp; [Reddit](https://www.reddit.com/user/Fluid_Catch1243/)

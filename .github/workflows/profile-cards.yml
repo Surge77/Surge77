@@ -1,0 +1,53 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "40 19 * * *" # 01:10 IST daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["profile/**", "!profile/cards/**"]
+  pull_request:
+    paths: ["profile/**", ".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node --test profile/test/cards.test.mjs
+      - run: node profile/fetch.mjs && node profile/render.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: node --test profile/test/cards.test.mjs
+      - run: node profile/fetch.mjs && node profile/render.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit the cards if they changed
+        run: |
+          git add README.md profile/cards
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(profile): refresh activity cards"
+          git pull --rebase
+          git push
