@@ -7,7 +7,6 @@ const loop = (name, hidden, shown) =>
   `@keyframes ${name}{0%{${hidden}}${at(0.4)},${at(15)}{${shown}}${at(15.3)},100%{${hidden}}}.${name}{animation-name:${name}}`;
 
 const KINDS = {
-  pop: loop('pop', 'transform:scale(0)', 'transform:scale(1)'),
   drop: loop('drop', 'transform:translateY(-28px);opacity:0', 'transform:none;opacity:1'),
 };
 

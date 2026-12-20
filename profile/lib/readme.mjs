@@ -1,6 +1,5 @@
 import { esc } from './svg.mjs';
 import { statRows } from './stats.mjs';
-import { streakFacts } from './streak.mjs';
 
 export function picture(card, alt) {
   const file = (variant) => `profile/cards/${card}-${variant}.svg`;
@@ -12,13 +11,9 @@ export function picture(card, alt) {
 </picture>`;
 }
 
-export function altTexts(data) {
-  const { total, currentText, longestText, range } = streakFacts(data.calendar);
-  return {
-    stats: statRows(data.stats).map(([name, value]) => `${name}: ${value.toLocaleString('en-US')}`).join(', '),
-    streak: `${total} contributions in the last year. Current streak: ${currentText}. Longest streak: ${longestText}${range && `, ${range}`}.`,
-  };
-}
+export const altTexts = (data) => ({
+  stats: statRows(data.stats).map(([name, value]) => `${name}: ${value.toLocaleString('en-US')}`).join(', '),
+});
 
 // Replaces only the text between <!-- card:name --> and <!-- /card:name -->.
 export function fillCards(readme, alts) {

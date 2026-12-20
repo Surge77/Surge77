@@ -79,8 +79,6 @@ Here are some ideas to get you started:
 
 ## 📈 My GitHub Activity
 
-### Stats
-
 <!-- card:stats -->
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-narrow-dark.svg">
@@ -89,17 +87,6 @@ Here are some ideas to get you started:
   <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,664, Pull requests: 326, Issues: 20, Stars: 8, Repositories: 90">
 </picture>
 <!-- /card:stats -->
-
-### Streak
-
-<!-- card:streak -->
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/streak-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="profile/cards/streak-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <img src="profile/cards/streak-light.svg" width="100%" alt="3,209 contributions in the last year. Current streak: 1 day. Longest streak: 14 days, 16 to 29 October.">
-</picture>
-<!-- /card:streak -->
 
 ## 🕹️ Connect with me
 

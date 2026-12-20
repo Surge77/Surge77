@@ -12,7 +12,6 @@ const query = `query($login:String!,$prs:String!,$issues:String!){
   issues:search(type:ISSUE,query:$issues){issueCount}
   user(login:$login){
     repositories(first:100,ownerAffiliations:OWNER,privacy:PUBLIC,isFork:false,orderBy:{field:STARGAZERS,direction:DESC}){totalCount nodes{stargazerCount}}
-    recent:contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}
     ${years.map((y) => `y${y}:contributionsCollection(from:"${y}-01-01T00:00:00Z",to:"${y}-12-31T23:59:59Z"){
       totalCommitContributions commitContributionsByRepository(maxRepositories:100){repository{isPrivate} contributions{totalCount}}}`).join('\n')}
   }}`;
@@ -35,8 +34,7 @@ const data = {
     stars: user.repositories.nodes.reduce((sum, r) => sum + r.stargazerCount, 0),
     repositories: user.repositories.totalCount,
   },
-  calendar: user.recent.contributionCalendar,
 };
 await mkdir(new URL('data/', import.meta.url), { recursive: true });
 await writeFile(new URL('data/github.json', import.meta.url), JSON.stringify(data));
-console.log(data.stats, `${data.calendar.totalContributions} contributions in the last year`);
+console.log(data.stats);
