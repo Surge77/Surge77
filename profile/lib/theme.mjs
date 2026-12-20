@@ -1,11 +1,11 @@
-// GitHub's own colours, so the cards look native on the profile page.
+// GitHub's own reds and text colours. Shades run from the base of a tower to its top.
 export const themes = {
   light: {
-    levels: ['#eff2f5', '#aceebb', '#4ac26b', '#2da44e', '#116329'],
+    shades: ['#fa4549', '#cf222e', '#82071e'],
     text: '#1f2328', muted: '#59636e',
   },
   dark: {
-    levels: ['#151b23', '#033a16', '#196c2e', '#2ea043', '#56d364'],
+    shades: ['#8e1519', '#b62324', '#f85149'],
     text: '#f0f6fc', muted: '#9198a1',
   },
 };
