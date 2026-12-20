@@ -26,17 +26,6 @@ Here are some ideas to get you started:
 
 📍**India  |  🚀  I build developer tools and systems software — CLIs, desktop apps, and AI-agent infrastructure.** 
 
-## About me
-
-<!-- card:about -->
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/about-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="profile/cards/about-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
-  <img src="profile/cards/about-light.svg" width="100%" alt="Dec 2026: aura, interruptible voice loop. Nov 2026: strata, storage engine release candidate. Jul 2026: evalgate, judge calibrated, 83 of 90 labels agree. Jun 2026: relay, two-node fleet behind a load balancer. Jun 2026: limitbook-java, 2.44M orders/sec on one thread. Jul 2025: dsa-lab, data structures from scratch">
-</picture>
-<!-- /card:about -->
-
 ## Current projects
 
 - [uptick](https://github.com/Surge77/uptick) - Distributed uptime monitoring, incident tracking and public status pages — multi-region quorum probing, dependency-aware alert suppression, SLA computed from real incident durations (TypeScript)
@@ -97,7 +86,7 @@ Here are some ideas to get you started:
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="profile/cards/stats-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-  <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,664, Pull requests: 325, Issues: 20, Stars: 8, Repositories: 90">
+  <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,664, Pull requests: 326, Issues: 20, Stars: 8, Repositories: 90">
 </picture>
 <!-- /card:stats -->
 
@@ -108,7 +97,7 @@ Here are some ideas to get you started:
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/streak-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="profile/cards/streak-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <img src="profile/cards/streak-light.svg" width="100%" alt="3,208 contributions in the last year. Current streak: 1 day. Longest streak: 14 days, 16 to 29 October.">
+  <img src="profile/cards/streak-light.svg" width="100%" alt="3,209 contributions in the last year. Current streak: 1 day. Longest streak: 14 days, 16 to 29 October.">
 </picture>
 <!-- /card:streak -->
 

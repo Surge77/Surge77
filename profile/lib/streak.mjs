@@ -38,7 +38,7 @@ export function streak({ calendar, theme: t, narrow }) {
   const figures = [
     [facts.total, narrow ? 'in the last year' : 'contributions in the last year', t.text],
     [facts.currentText, 'current streak', t.text],
-    [facts.longestText, narrow ? 'longest streak' : `longest streak, ${facts.range}`, t.hash],
+    [facts.longestText, narrow ? 'longest streak' : `longest streak, ${facts.range}`, t.goldText],
   ];
   figures.forEach(([value, caption, fill], i) => {
     const x = (i * width) / 3;

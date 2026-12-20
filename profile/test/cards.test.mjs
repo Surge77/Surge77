@@ -1,7 +1,6 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { about } from '../lib/about.mjs';
 import { currentStreak, dateRange, longestStreak } from '../lib/calendar.mjs';
 import { altTexts, fillCards } from '../lib/readme.mjs';
 import { stats, towerSquares } from '../lib/stats.mjs';
@@ -9,7 +8,6 @@ import { monthLabels, streak } from '../lib/streak.mjs';
 import { themes } from '../lib/theme.mjs';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
-const { log } = JSON.parse(read('../config.json'));
 const date = (i) => new Date(Date.UTC(2026, 0, 4 + i)).toISOString().slice(0, 10);
 const make = (counts) => counts.map((c, i) => ({ date: date(i), contributionCount: c, contributionLevel: c ? 'SECOND_QUARTILE' : 'NONE' }));
 const year = make(Array.from({ length: 367 }, (_, i) => (i % 10 === 0 ? 0 : 3)));
@@ -17,7 +15,7 @@ const calendar = { totalContributions: 1234, weeks: Array.from({ length: 53 }, (
 const numbers = { commits: 2664, pullRequests: 325, issues: 20, stars: 0, repositories: 90 };
 
 const variants = Object.entries(themes).flatMap(([mode, theme]) => [false, true].map((narrow) => ({ mode, theme, narrow })));
-const draw = (v) => ({ about: about({ log, ...v }), stats: stats({ stats: numbers, ...v }), streak: streak({ calendar, ...v }) });
+const draw = (v) => ({ stats: stats({ stats: numbers, ...v }), streak: streak({ calendar, ...v }) });
 
 test('longest streak returns its days, and the first of equal runs wins', () => {
   assert.deepEqual(longestStreak(make([1, 1, 0, 2, 3, 0])), [date(0), date(1)]);
@@ -67,16 +65,16 @@ test('an empty year still renders', () => {
   for (const v of variants) assert.doesNotMatch(streak({ calendar: empty, ...v }), /NaN|undefined|Infinity/);
 });
 test('filling cards changes only the marked blocks, in either line ending', () => {
-  const alts = altTexts({ log, data: { stats: numbers, calendar } });
+  const alts = altTexts({ stats: numbers, calendar });
   for (const eol of ['\n', '\r\n']) {
     const before = ['# Mine', ...Object.keys(alts).flatMap((c) => [`<!-- card:${c} -->`, 'old', `<!-- /card:${c} -->`, `after ${c}`])].join(eol);
     const after = fillCards(before, alts);
-    assert.ok(after.startsWith(`# Mine${eol}`) && after.includes('after about') && after.endsWith('after streak') && !after.includes('old'));
+    assert.ok(after.startsWith(`# Mine${eol}`) && after.includes('after stats') && after.endsWith('after streak') && !after.includes('old'));
     assert.equal(after.includes('\r\n'), eol === '\r\n');
     assert.equal(fillCards(after, alts), after);
   }
-  assert.throws(() => fillCards('# Nothing here', alts), /card:about/);
+  assert.throws(() => fillCards('# Nothing here', alts), /card:stats/);
 });
 test('the README has a block for every card', () => {
-  for (const card of ['about', 'stats', 'streak']) assert.ok(read('../../README.md').includes(`<!-- card:${card} -->`), card);
+  for (const card of ['stats', 'streak']) assert.ok(read('../../README.md').includes(`<!-- card:${card} -->`), card);
 });

@@ -12,10 +12,9 @@ export function picture(card, alt) {
 </picture>`;
 }
 
-export function altTexts({ log, data }) {
+export function altTexts(data) {
   const { total, currentText, longestText, range } = streakFacts(data.calendar);
   return {
-    about: log.map((e) => `${e.date}: ${e.repo}, ${e.message}`).join('. '),
     stats: statRows(data.stats).map(([name, value]) => `${name}: ${value.toLocaleString('en-US')}`).join(', '),
     streak: `${total} contributions in the last year. Current streak: ${currentText}. Longest streak: ${longestText}${range && `, ${range}`}.`,
   };
