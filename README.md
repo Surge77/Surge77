@@ -79,6 +79,15 @@ Here are some ideas to get you started:
 
 ## 📈 My GitHub Activity
 
+<!-- card:stats -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="profile/cards/stats-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,664, Pull requests: 326, Issues: 20, Stars: 8, Repositories: 90">
+</picture>
+<!-- /card:stats -->
+
 ![GitHub Timeline](https://www.githubtimeline.com/api/embed/svg/ght_zYrqCy8RsGmtrVlqzAUQdFkdNLHhPfqN?view=active&theme=cherry-blossom&width=1200)
 
 <!-- Optional parameters:
@@ -87,27 +96,6 @@ Here are some ideas to get you started:
   - width: 400-1200 (default: 800)
 -->
 
-![Contribution activity](https://ghchart.rshah.org/e05c8a/Surge77)
-
-
-
-
 ## 🕹️ Connect with me
 
-📫 **Email —** [work.tejasx@gmail.com](mailto:work.tejasx@gmail.com)
-
-<a href="https://x.com/TEJAS17__" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/ba2f1dd61a467765512819794257a3ff/raw/8c9143f52df9d1ee048f06c8d02381a225774937/twitter.svg" alt="X" width="40" />
-</a>
-
-<a href="https://www.linkedin.com/in/tjx7777" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/f1d1966766941584eb3b4b04c9d589e6/raw/8a42e4d3cf5850b0254eb52b7fc2e966f94e1ff5/Linkedin.svg" alt="LinkedIn" width="40" />
-</a>
-
-<a href="https://t.me/QzQa77" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/10a16ba5de08aa2a313bcc518bbfe401/raw/bd734fdd2795752a332ef15211a3301d8c058139/Telegram.svg" alt="Telegram" width="40" />
-</a>
-
-<a href="https://www.reddit.com/user/Fluid_Catch1243/" target="_blank">
-  <img src="https://gist.githubusercontent.com/Surge77/05ac1825b61cd5c6bfd035824a135644/raw/d6ed772037261ab73a3b8dffd3318d6c37c1d91c/reddit.svg" alt="Reddit" width="40" />
-</a>
+[Email](mailto:work.tejasx@gmail.com)&nbsp;&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/tjx7777)&nbsp;&nbsp;&nbsp; [X](https://x.com/TEJAS17__)&nbsp;&nbsp;&nbsp; [Telegram](https://t.me/QzQa77)&nbsp;&nbsp;&nbsp; [Reddit](https://www.reddit.com/user/Fluid_Catch1243/)
