@@ -32,8 +32,8 @@ export function stats({ stats: data, theme: t, narrow }) {
     const height = Math.ceil(count / perRow);
     for (let s = 0; s < count; s++) {
       const row = Math.floor(s / perRow);
-      const shade = 2 + Math.min(2, Math.floor(((row + 0.5) / height) * 3));
-      body += square(left + (s % perRow) * pitch, base - (row + 1) * pitch, size, t.levels[shade], move('drop', i * 0.18 + row * 0.13 + (s % perRow) * 0.03));
+      const shade = Math.min(2, Math.floor(((row + 0.5) / height) * 3));
+      body += square(left + (s % perRow) * pitch, base - (row + 1) * pitch, size, t.shades[shade], move('drop', i * 0.18 + row * 0.13 + (s % perRow) * 0.03));
     }
     body += label(left, base + (narrow ? 22 : 28), narrow ? 20 : 26, t.text, value.toLocaleString('en-US'), ' font-weight="600"');
     body += label(left, base + (narrow ? 39 : 49), narrow ? 12 : 14, t.muted, narrow ? { 'Pull requests': 'PRs', Repositories: 'Repos' }[name] ?? name : name);
