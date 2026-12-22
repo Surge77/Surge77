@@ -84,7 +84,7 @@ Here are some ideas to get you started:
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/stats-narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="profile/cards/stats-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-  <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,688, Pull requests: 329, Issues: 20, Stars: 8, Repositories: 90">
+  <img src="profile/cards/stats-light.svg" width="100%" alt="Commits: 2,776, Pull requests: 341, Issues: 20, Stars: 8, Repositories: 90">
 </picture>
 <!-- /card:stats -->
 
